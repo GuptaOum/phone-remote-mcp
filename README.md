@@ -13,7 +13,8 @@ self-hosted.
 
 [End-to-end encryption](#end-to-end-encryption) ·
 [Quick start](#quick-start) ·
-[What you can ask](#what-you-can-ask) ·
+[What it can do](#what-it-can-do) ·
+[Your own workflows](#build-your-own-agentic-workflows) ·
 [Safety](#safety)
 
 ## Demo
@@ -59,6 +60,18 @@ phone refuse anything that is not encrypted.
 
 Protocol, threat model and tests: [docs/E2EE.md](docs/E2EE.md).
 
+## What it can do
+
+| Area | Your agent can | Tools |
+|---|---|---|
+| **See** | Read the screen as text and buttons, take screenshots, know which app is open | `get_ui_tree` `take_screenshot` `get_foreground_app` |
+| **Control** | Tap, type, swipe, scroll, press Back or Home, wait for something to appear | `tap` `type_text` `swipe` `scroll` `long_press` `press_key` `wait_for` |
+| **Apps and settings** | Open apps, links and settings pages, set the volume | `open_app` `list_apps` `open_url` `open_settings` `set_volume` |
+| **Information** | Read notifications and OTPs, the clipboard, contacts and long lists | `read_notifications` `get_clipboard` `find_contact` `collect_list` |
+| **Files** | Browse, fetch, send, open, share and delete files | `list_files` `get_file` `send_local_file` `open_file` `share_file` `delete_file` |
+| **Find the phone** | Locate it, ring it, flash its light | `get_location` `ring` `flash_light` |
+| **Look after it** | Check battery and storage, find unused apps, clear data or uninstall | `get_device_status` `find_unused_apps` `clear_app_storage` `uninstall_app` |
+
 ## What you can ask
 
 | | |
@@ -74,8 +87,45 @@ There are **38 tools** behind this, and the results are trimmed to save tokens:
 the agent reads the screen as a short list of buttons and texts, and takes a
 screenshot only when it has to.
 
-Because it is a standard MCP server, you can also schedule it (*"every morning,
-summarise overnight notifications"*) or build your own agents on it.
+## Build your own agentic workflows
+
+Anyone can make one, and you don't have to write code: describe the job in plain
+words and the agent picks the tools and chains them. Because this is a standard
+MCP server, the same workflow works in Claude, Cursor, Codex or an agent you
+build yourself.
+
+| Workflow | Tell your agent |
+|---|---|
+| **Morning brief** | *"Read my notifications, tell me what needs a reply, and check the battery."* |
+| **Photos to laptop** | *"Find the photos I took today and copy them to D:\\Backup."* |
+| **Share a document** | *"Send report.pdf from this laptop to my phone and attach it to Mom's WhatsApp chat. Let me press send."* |
+| **List to spreadsheet** | *"Collect every song in this playlist and save it as a CSV."* |
+| **Storage cleanup** | *"List apps I haven't used in 3 months with their size. Uninstall only the ones I name."* |
+| **Test your app** | *"Open my app, go through sign-up with test data and screenshot each step."* |
+| **Lost phone** | *"Ring my phone, flash its light and tell me where it is."* |
+
+Copying files to or from a computer needs an agent that can use it, such as
+Claude Code.
+
+### Save one and reuse it
+
+Write the steps once as a skill. In Claude Code, put this in
+`.claude/skills/morning-brief/SKILL.md`:
+
+```markdown
+---
+name: morning-brief
+description: Summarise my phone's overnight notifications. Use when I ask for my morning brief.
+---
+
+1. Find my phone and check its battery and storage.
+2. Read the notifications.
+3. Group them: needs a reply, deliveries and bills, everything else.
+4. Give me a short summary. Do not open, reply to or delete anything.
+```
+
+Then say *"morning brief"* or type `/morning-brief`. To run it on a schedule, use
+your agent's scheduler; the phone must be online at that time.
 
 ## Quick start
 
@@ -115,7 +165,7 @@ npm install --omit=dev
 cd ..
 node agent/index.mjs login
 node agent/index.mjs pair
-claude mcp add phone-remote-private -- node /full/path/phone-remote/agent/index.mjs
+claude mcp add phone-remote-private -- node /full/path/phone-remote-mcp/agent/index.mjs
 ```
 
 During `pair`, tap the lock at the top of the app and choose *Pair a browser*.

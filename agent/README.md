@@ -47,7 +47,7 @@ Use the full path to `agent/index.mjs`.
 **Claude Code:**
 
 ```
-claude mcp add phone-remote-private -- node /full/path/phone-remote/agent/index.mjs
+claude mcp add phone-remote-private -- node /full/path/phone-remote-mcp/agent/index.mjs
 ```
 
 **Claude Desktop, Cursor and others** (`mcpServers` in their config file):
@@ -57,7 +57,7 @@ claude mcp add phone-remote-private -- node /full/path/phone-remote/agent/index.
   "mcpServers": {
     "phone-remote-private": {
       "command": "node",
-      "args": ["/full/path/phone-remote/agent/index.mjs"]
+      "args": ["/full/path/phone-remote-mcp/agent/index.mjs"]
     }
   }
 }
