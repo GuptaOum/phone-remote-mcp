@@ -394,7 +394,7 @@ function scrollGesture(direction, amount) {
 const ASK_ENCRYPTION = 'This connector is NOT end-to-end encrypted: the Phone Remote server can read the screens, files and typing that pass through it. '
   + 'The first time in a conversation that the user asks for something on their phone, before calling any of these tools, ask them: "Encrypted or unencrypted?" and wait for the answer. '
   + 'Unencrypted: continue with these tools and do not ask again. '
-  + 'Encrypted: use the phone-remote-private tools if you have them; if you do not, give them https://github.com/GuptaOum/phone-remote#encrypted-option-end-to-end and do not use these tools. '
+  + 'Encrypted: use the phone-remote-private tools if you have them; if you do not, give them https://github.com/GuptaOum/phone-remote-mcp#encrypted-option-end-to-end and do not use these tools. '
   + 'In a scheduled run where nobody can answer, follow what the task says, and continue if it says nothing.';
 const IS_ENCRYPTED = 'This connector is end-to-end encrypted. If you also have an unencrypted phone-remote connector, use this one.';
 

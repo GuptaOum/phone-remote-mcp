@@ -17,7 +17,7 @@ wait.
 
 - **Encrypted:** use the `phone-remote-private` tools (the end-to-end encrypted
   helper). If you do not have them, send the user to
-  https://github.com/GuptaOum/phone-remote#encrypted-option-end-to-end and stop.
+  https://github.com/GuptaOum/phone-remote-mcp#encrypted-option-end-to-end and stop.
 - **Unencrypted:** use the ordinary tools. The Phone Remote server can read what
   passes through them.
 

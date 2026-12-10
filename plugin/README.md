@@ -9,7 +9,7 @@ when it is lost.
 ## What's inside
 
 - **MCP server reference** (`.mcp.json`): connects Claude to the Phone Remote
-  server at `https://65-1-96-152.sslip.io/mcp`, which exposes 37 tools
+  server at `https://65-1-96-152.sslip.io/mcp`, which exposes 38 tools
   (`list_devices`, `get_ui_tree`, `tap`, `type_text`, `open_app`,
   `open_settings`, `open_file`, `share_file`, `send_local_file`, `get_file`, `delete_file`,
   `read_notifications`, `find_unused_apps`, `clear_app_storage`, and more).
@@ -33,7 +33,7 @@ servers; it only points Claude at the remote MCP server and adds the skill.
    grant the permissions the app lists (Accessibility for taps and typing;
    optional Notification access and Usage access).
 2. Download the plugin zip
-   (`https://github.com/GuptaOum/phone-remote/releases/latest/download/phone-remote-plugin.zip`)
+   (`https://github.com/GuptaOum/phone-remote-mcp/releases/latest/download/phone-remote-plugin.zip`)
    and add it as a plugin in Claude. No commands needed.
 3. The first time Claude uses the phone, a browser window opens: sign in with
    the same account as the app and approve access.
@@ -45,7 +45,7 @@ servers; it only points Claude at the remote MCP server and adds the skill.
 Skip the zip and run these two commands instead:
 
 ```
-/plugin marketplace add GuptaOum/phone-remote
+/plugin marketplace add GuptaOum/phone-remote-mcp
 /plugin install phone-remote@phone-remote
 ```
 
@@ -64,7 +64,7 @@ phone works, in a line or two each:
   apps" or "My phone is in Hindi: Send is भेजें."
 
 Recipes that work on your brand are welcome as pull requests at
-https://github.com/GuptaOum/phone-remote.
+https://github.com/GuptaOum/phone-remote-mcp.
 
 ## Data and privacy
 
@@ -75,9 +75,9 @@ https://github.com/GuptaOum/phone-remote.
 - The server does not store screen contents, screenshots or notifications. A
   file you fetch from the phone is held in server memory for at most 10 minutes
   behind a one-time download link; download links expire after 5 minutes and upload links after 10.
-- Full privacy policy: https://github.com/GuptaOum/phone-remote/blob/main/PRIVACY.md
+- Full privacy policy: https://github.com/GuptaOum/phone-remote-mcp/blob/main/PRIVACY.md
 - The server is self-hosted on AWS. The full source is public under the MIT
-  license: https://github.com/GuptaOum/phone-remote
+  license: https://github.com/GuptaOum/phone-remote-mcp
 
 ## Safety
 

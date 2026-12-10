@@ -6,7 +6,7 @@ Phone Remote lets you control your own Android phone from a web dashboard or
 from an AI agent (such as Claude) through its MCP server. This policy covers the
 hosted service at `https://65-1-96-152.sslip.io`, the Phone Remote Android app,
 and the Phone Remote plugin for Claude. The full source code is public under the
-MIT license at https://github.com/GuptaOum/phone-remote, so you can check
+MIT license at https://github.com/GuptaOum/phone-remote-mcp, so you can check
 everything described here.
 
 ## What we store
@@ -70,7 +70,7 @@ On Amazon Web Services in the ap-south-1 (Mumbai) region.
 - Turn off the app's Accessibility, Notification access or Usage access
   permissions on the phone at any time; the related features stop working.
 - To delete your account and its stored data, open an issue at
-  https://github.com/GuptaOum/phone-remote/issues asking for deletion (do not
+  https://github.com/GuptaOum/phone-remote-mcp/issues asking for deletion (do not
   post your password); we will confirm and delete it.
 
 ## Children
@@ -84,4 +84,4 @@ the repository.
 
 ## Contact
 
-Questions: https://github.com/GuptaOum/phone-remote/issues
+Questions: https://github.com/GuptaOum/phone-remote-mcp/issues

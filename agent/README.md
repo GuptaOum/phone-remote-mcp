@@ -18,8 +18,8 @@ The AI company still sees everything the agent reads. The server still sees who 
 You need [Node.js](https://nodejs.org) 22 or newer, and the latest Phone Remote app on the phone.
 
 ```
-git clone https://github.com/GuptaOum/phone-remote
-cd phone-remote/server
+git clone https://github.com/GuptaOum/phone-remote-mcp
+cd phone-remote-mcp/server
 npm install --omit=dev
 cd ..
 ```

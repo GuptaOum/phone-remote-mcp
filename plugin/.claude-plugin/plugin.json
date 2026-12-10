@@ -5,10 +5,10 @@
   "author": {
     "name": "GuptaOum"
   },
-  "homepage": "https://github.com/GuptaOum/phone-remote",
-  "repository": "https://github.com/GuptaOum/phone-remote",
+  "homepage": "https://github.com/GuptaOum/phone-remote-mcp",
+  "repository": "https://github.com/GuptaOum/phone-remote-mcp",
   "license": "MIT",
-  "privacyPolicyUrl": "https://github.com/GuptaOum/phone-remote/blob/main/PRIVACY.md",
+  "privacyPolicyUrl": "https://github.com/GuptaOum/phone-remote-mcp/blob/main/PRIVACY.md",
   "icon": ".claude-plugin/icon.png",
   "keywords": [
     "android",

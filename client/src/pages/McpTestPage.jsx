@@ -148,7 +148,7 @@ export default function McpTestPage() {
         <p className="muted">Add this address as a custom connector in your AI app, then sign in with this account.</p>
         <p className="muted">
           With this address the server can read what the agent and your phone send each other. For end-to-end
-          encryption, run the <a href="https://github.com/GuptaOum/phone-remote/tree/main/agent#readme" target="_blank" rel="noreferrer">encrypted helper</a> on your computer instead.
+          encryption, run the <a href="https://github.com/GuptaOum/phone-remote-mcp/tree/main/agent#readme" target="_blank" rel="noreferrer">encrypted helper</a> on your computer instead.
         </p>
         {limits && <p className="note"><AlertCircle size={15} /> {limits}</p>}
       </section>

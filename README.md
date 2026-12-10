@@ -2,6 +2,10 @@
 
 **Give your AI agent a real Android phone, without handing the server your data.**
 
+**Think Claude Dispatch, for Android.** Dispatch lets you hand Claude a task to
+do on your computer; Phone Remote lets Claude do it on your phone.
+*(An independent project, not made by Anthropic.)*
+
 Claude, Cursor, Codex and other AI agents can read your phone's screen, tap,
 type, open apps, read OTPs and move files. You can watch and control it yourself
 from a web dashboard. No root. Free and open source (MIT), hosted or
@@ -82,7 +86,7 @@ summarise overnight notifications"*) or build your own agents on it.
 **Claude Code** (server and skill together):
 
 ```
-/plugin marketplace add GuptaOum/phone-remote
+/plugin marketplace add GuptaOum/phone-remote-mcp
 /plugin install phone-remote@phone-remote
 ```
 
@@ -90,7 +94,7 @@ Then run `/mcp`, pick the Phone Remote server and choose *Authenticate*.
 
 | Agent | How to connect |
 |---|---|
-| Claude app | Add [`phone-remote-plugin.zip`](https://github.com/GuptaOum/phone-remote/releases/latest/download/phone-remote-plugin.zip) as a plugin, or *Settings → Connectors → Add custom connector* with the address |
+| Claude app | Add [`phone-remote-plugin.zip`](https://github.com/GuptaOum/phone-remote-mcp/releases/latest/download/phone-remote-plugin.zip) as a plugin, or *Settings → Connectors → Add custom connector* with the address |
 | OpenAI Codex | `codex mcp add phone-remote --url https://65-1-96-152.sslip.io/mcp`, then `codex mcp login phone-remote` |
 | Cursor | [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=phone-remote&config=eyJ1cmwiOiJodHRwczovLzY1LTEtOTYtMTUyLnNzbGlwLmlvL21jcCJ9) |
 | VS Code | In `.vscode/mcp.json`: `{"servers":{"phone-remote":{"type":"http","url":"https://65-1-96-152.sslip.io/mcp"}}}` |
@@ -105,8 +109,8 @@ relays sealed messages. It needs [Node.js](https://nodejs.org) 22 or newer and
 the latest app.
 
 ```bash
-git clone https://github.com/GuptaOum/phone-remote
-cd phone-remote/server
+git clone https://github.com/GuptaOum/phone-remote-mcp
+cd phone-remote-mcp/server
 npm install --omit=dev
 cd ..
 node agent/index.mjs login
@@ -128,7 +132,7 @@ shortcuts and safety rules. It is plain Markdown, so you can add your own apps,
 routines and limits (*"never open my banking apps"*).
 
 ```bash
-npx skills add GuptaOum/phone-remote
+npx skills add GuptaOum/phone-remote-mcp
 ```
 
 ## The Android app
