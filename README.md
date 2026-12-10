@@ -79,7 +79,7 @@ summarise overnight notifications"*) or build your own agents on it.
 
 ## Quick start
 
-1. **Install the app:** [`phone-remote.apk`](https://65-1-96-152.sslip.io/phone-remote.apk). Create an account and grant the permissions it lists.
+1. **Install the app:** [`phone-remote.apk`](https://github.com/GuptaOum/phone-remote-mcp/releases/latest/download/phone-remote.apk). Create an account and grant the permissions it lists.
 2. **Connect your agent** to `https://65-1-96-152.sslip.io/mcp` (below).
 3. **Approve once.** Sign in with the same account in the browser window that opens. No API key to copy.
 
