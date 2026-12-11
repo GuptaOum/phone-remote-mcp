@@ -15,6 +15,7 @@ self-hosted.
 [Quick start](#quick-start) ·
 [What it can do](#what-it-can-do) ·
 [Your own workflows](#build-your-own-agentic-workflows) ·
+[Hosted on AWS](#hosted-on-aws) ·
 [Safety](#safety)
 
 ## Demo
