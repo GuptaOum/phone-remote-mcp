@@ -97,8 +97,8 @@ instead, which is not encrypted.
 **1. Install the helper (once).** You need [Node.js](https://nodejs.org) 22 or newer.
 
 ```bash
-git clone https://github.com/GuptaOum/phone-remote
-cd phone-remote/server
+git clone https://github.com/GuptaOum/phone-remote-mcp
+cd phone-remote-mcp/server
 npm install --omit=dev
 cd ..
 node agent/index.mjs login
@@ -115,15 +115,15 @@ node agent/index.mjs login
 
 | AI app | How |
 |---|---|
-| Claude Code | `claude mcp add phone-remote-private -- node /full/path/phone-remote/agent/index.mjs` |
-| OpenAI Codex | `codex mcp add phone-remote-private -- node /full/path/phone-remote/agent/index.mjs` |
+| Claude Code | `claude mcp add phone-remote-private -- node /full/path/phone-remote-mcp/agent/index.mjs` |
+| OpenAI Codex | `codex mcp add phone-remote-private -- node /full/path/phone-remote-mcp/agent/index.mjs` |
 | Claude Desktop, Cursor, Antigravity | Add this under `mcpServers` in the app's MCP config file (`mcp.json`, `mcp_config.json` or similar), then restart the app |
 | VS Code | The same, under `servers` in `.vscode/mcp.json`, with `"type": "stdio"` |
 
 ```json
 "phone-remote-private": {
   "command": "node",
-  "args": ["/full/path/phone-remote/agent/index.mjs"]
+  "args": ["/full/path/phone-remote-mcp/agent/index.mjs"]
 }
 ```
 
